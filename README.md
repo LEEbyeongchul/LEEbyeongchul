@@ -19,7 +19,7 @@
 
 ### 자격 · 교육
 
-ADsP, SQLD, LG Aimers 9기 수료
+ADsP, LG Aimers 9기 수료
 
 ### 주로 쓰는 것
 
